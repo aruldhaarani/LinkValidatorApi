@@ -1,0 +1,6 @@
+@LinkValidatorApi_HostAddress = http://localhost:5063
+
+GET {{LinkValidatorApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

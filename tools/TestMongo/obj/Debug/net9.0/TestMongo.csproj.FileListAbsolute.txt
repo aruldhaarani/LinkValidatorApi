@@ -1,0 +1,12 @@
+c:\Projects\LinkValidatorApi\tools\TestMongo\bin\Debug\net9.0\TestMongo.deps.json
+c:\Projects\LinkValidatorApi\tools\TestMongo\bin\Debug\net9.0\TestMongo.dll
+c:\Projects\LinkValidatorApi\tools\TestMongo\bin\Debug\net9.0\TestMongo.pdb
+c:\Projects\LinkValidatorApi\tools\TestMongo\obj\Debug\net9.0\TestMongo.csproj.AssemblyReference.cache
+c:\Projects\LinkValidatorApi\tools\TestMongo\obj\Debug\net9.0\TestMongo.GeneratedMSBuildEditorConfig.editorconfig
+c:\Projects\LinkValidatorApi\tools\TestMongo\obj\Debug\net9.0\TestMongo.AssemblyInfoInputs.cache
+c:\Projects\LinkValidatorApi\tools\TestMongo\obj\Debug\net9.0\TestMongo.AssemblyInfo.cs
+c:\Projects\LinkValidatorApi\tools\TestMongo\obj\Debug\net9.0\TestMongo.csproj.CoreCompileInputs.cache
+c:\Projects\LinkValidatorApi\tools\TestMongo\obj\Debug\net9.0\TestMongo.dll
+c:\Projects\LinkValidatorApi\tools\TestMongo\obj\Debug\net9.0\refint\TestMongo.dll
+c:\Projects\LinkValidatorApi\tools\TestMongo\obj\Debug\net9.0\TestMongo.pdb
+c:\Projects\LinkValidatorApi\tools\TestMongo\obj\Debug\net9.0\ref\TestMongo.dll
